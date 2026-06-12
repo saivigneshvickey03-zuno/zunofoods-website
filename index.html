@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZunoFoods - Healthy Millet-Based Snacks | Nutritious Everyday Wellness</title>
+    <meta name="description" content="Discover ZunoFoods - Premium millet-based snacks, bars, and smoothies. No artificial preservatives. Rich in fiber & protein. Shop healthy snacking solutions.">
+    <meta name="keywords" content="millet snacks, healthy food, FMCG, organic snacks, health bars, Indian superfood">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='45' fill='%236B8E23'/><text x='50' y='60' font-size='50' font-weight='bold' fill='white' text-anchor='middle' font-family='Arial'>Z</text></svg>">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    
+    <!-- Schema Markup -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "ZunoFoods",
+      "url": "https://zunofood.com",
+      "logo": "https://zunofood.com/logo.png",
+      "description": "Premium millet-based healthy snacks and food products",
+      "sameAs": ["https://facebook.com/zunofood", "https://instagram.com/zunofood", "https://twitter.com/zunofood"]
+    }
+    </script>
+    
+    <!-- Google Analytics 4 -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-XXXXXXXXXX', {
+            'page_path': window.location.pathname,
+            'anonymize_ip': true
+        });
+    </script>
+    
+    <!-- Meta Pixel -->
+    <img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=XXXXXXXXXX&ev=PageView&noscript=1" />
+    
+    <!-- Preload critical resources -->
+    <link rel="preload" as="image" href="images/hero-banner.jpg" media="(min-width: 768px)">
+    <link rel="preload" as="image" href="images/hero-banner-mobile.jpg" media="(max-width: 767px)">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar sticky-nav">
+        <div class="container nav-container">
+            <div class="logo">
+                <span class="logo-icon">🌾</span>
+                <span class="logo-text">ZunoFoods</span>
+            </div>
+            
+            <div class="nav-menu">
+                <a href="#products" class="nav-link">Products</a>
+                <a href="#why-millets" class="nav-link">Why Millets</a>
+                <a href="#testimonials" class="nav-link">Reviews</a>
+                <a href="#faq" class="nav-link">FAQ</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            
+            <div class="nav-actions">
+                <button class="search-btn" id="searchBtn" aria-label="Search">🔍</button>
+                <button class="cart-btn" id="cartBtn" aria-label="Shopping cart">
+                    🛒
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <button class="menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#products" class="mobile-menu-link">Products</a>
+        <a href="#why-millets" class="mobile-menu-link">Why Millets</a>
+        <a href="#testimonials" class="mobile-menu-link">Reviews</a>
+        <a href="#faq" class="mobile-menu-link">FAQ</a>
+        <a href="#contact" class="mobile-menu-link">Contact</a>
+    </div>
+
+    <!-- Free Shipping Banner -->
+    <div class="banner banner-shipping">
+        <p>🎉 FREE SHIPPING on orders above ₹499 | Code: ZUNOHEALTHY</p>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-headline">Healthy Snacking Powered by Millets</h1>
+            <p class="hero-subheadline">Nutritious Millet Bars, Thins, Porridge & Smoothies Crafted for Everyday Wellness.</p>
+            
+            <div class="hero-cta">
+                <button class="cta-btn cta-primary" onclick="document.getElementById('products').scrollIntoView({behavior: 'smooth'})">
+                    Shop Now
+                </button>
+                <button class="cta-btn cta-secondary" onclick="document.getElementById('products').scrollIntoView({behavior: 'smooth'})">
+                    Explore Products
+                </button>
+            </div>
+
+            <div class="trust-badges">
+                <span class="badge">✓ No Preservatives</span>
+                <span class="badge">✓ 100% Natural</span>
+                <span class="badge">✓ High Fiber</span>
+            </div>
+        </div>
+        
+        <div class="hero-image">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400'%3E%3Crect fill='%23f5f5f0' width='400' height='400'/%3E%3Ccircle cx='200' cy='200' r='150' fill='%236B8E23' opacity='0.1'/%3E%3Ctext x='200' y='200' font-size='80' font-weight='bold' fill='%236B8E23' text-anchor='middle' dominant-baseline='middle' font-family='Arial'%3EZuno🌾%3C/text%3E%3C/svg%3E" alt="ZunoFoods premium millet products" loading="lazy" width="400" height="400">
+        </div>
+    </section>
+
+    <!-- Why ZunoFoods -->
+    <section class="why-zuno">
+        <div class="container">
+            <h2 class="section-title">Why ZunoFoods</h2>
+            
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">🌾</div>
+                    <h3>Made with Nutritious Millets</h3>
+                    <p>Ancient superfood packed with essential nutrients</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">✨</div>
+                    <h3>No Artificial Preservatives</h3>
+                    <p>100% natural ingredients, naturally preserved</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">💪</div>
+                    <h3>Rich in Fiber & Protein</h3>
+                    <p>Complete nutrition for sustained energy</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">❤️</div>
+                    <h3>Healthy Everyday Nutrition</h3>
+                    <p>Supporting wellness for the whole family</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Categories -->
+    <section class="products" id="products">
+        <div class="container">
+            <h2 class="section-title">Our Products</h2>
+            
+            <div class="filter-bar">
+                <button class="filter-btn active" data-filter="all">All Products</button>
+                <button class="filter-btn" data-filter="bars">Millet Bars</button>
+                <button class="filter-btn" data-filter="thins">Millet Thins</button>
+                <button class="filter-btn" data-filter="porridge">Millet Porridge</button>
+                <button class="filter-btn" data-filter="smoothies">Millet Smoothies</button>
+            </div>
+
+            <div class="products-grid" id="productsGrid">
+                <!-- Products will be loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Best Sellers -->
+    <section class="best-sellers">
+        <div class="container">
+            <h2 class="section-title">Best Sellers 🔥</h2>
+            
+            <div class="best-sellers-grid" id="bestSellersGrid">
+                <!-- Best sellers will be loaded dynamically -->
+            </div>
+
+            <div class="frequently-bought">
+                <h3>Frequently Bought Together</h3>
+                <div class="combo-offer">
+                    <div class="combo-items">
+                        <span class="combo-item">🍫 Chocolate Bar</span>
+                        <span class="combo-plus">+</span>
+                        <span class="combo-item">🥫 Millet Porridge</span>
+                    </div>
+                    <p class="combo-price">Save ₹200</p>
+                    <button class="cta-btn cta-primary">Add Combo to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Millets -->
+    <section class="why-millets" id="why-millets">
+        <div class="container">
+            <h2 class="section-title">Why Millets? The Ancient Superfood</h2>
+            
+            <div class="millets-infographic">
+                <div class="infographic-item">
+                    <div class="info-number">1</div>
+                    <h4>High Fiber</h4>
+                    <p>Supports digestive health and sustained energy</p>
+                </div>
+                
+                <div class="infographic-item">
+                    <div class="info-number">2</div>
+                    <h4>Natural Energy</h4>
+                    <p>Complex carbs for all-day vitality</p>
+                </div>
+                
+                <div class="infographic-item">
+                    <div class="info-number">3</div>
+                    <h4>Better Digestion</h4>
+                    <p>Easily digestible and gut-friendly</p>
+                </div>
+                
+                <div class="infographic-item">
+                    <div class="info-number">4</div>
+                    <h4>Nutrient Rich</h4>
+                    <p>Essential minerals, vitamins, and antioxidants</p>
+                </div>
+                
+                <div class="infographic-item">
+                    <div class="info-number">5</div>
+                    <h4>Ancient Superfood</h4>
+                    <p>Indian heritage food with modern benefits</p>
+                </div>
+            </div>
+
+            <div class="millet-stats">
+                <div class="stat">
+                    <h4>12g</h4>
+                    <p>Protein per serving</p>
+                </div>
+                <div class="stat">
+                    <h4>8g</h4>
+                    <p>Fiber per serving</p>
+                </div>
+                <div class="stat">
+                    <h4>0g</h4>
+                    <p>Trans fat</p>
+                </div>
+                <div class="stat">
+                    <h4>100%</h4>
+                    <p>Natural ingredients</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Founder Story -->
+    <section class="founder-story">
+        <div class="container">
+            <div class="story-content">
+                <h2>Our Mission</h2>
+                <p class="story-text">
+                    At ZunoFoods, we believe healthy eating should be simple, delicious and accessible. Our products are crafted using the goodness of millets to help families make better food choices every day.
+                </p>
+                <p class="story-text">
+                    We're on a mission to revive the ancient wisdom of millets and make nutritious snacking a part of everyone's daily routine. Every product is made with love, care, and a commitment to your wellness.
+                </p>
+                
+                <div class="founder-cta">
+                    <p>Ready to join the healthy snacking revolution?</p>
+                    <button class="cta-btn cta-primary">Start Shopping</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <h2 class="section-title">What Our Customers Say</h2>
+            
+            <div class="testimonials-grid" id="testimonialsList">
+                <!-- Testimonials will be loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Signup -->
+    <section class="newsletter">
+        <div class="container">
+            <h2>Get 15% Off Your First Order</h2>
+            <p>Subscribe to our newsletter for exclusive deals and wellness tips</p>
+            
+            <form class="newsletter-form" id="newsletterForm">
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit" class="cta-btn cta-primary">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Are your products preservative-free?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes! All ZunoFoods products are made with 100% natural ingredients and contain no artificial preservatives. We use natural preservation methods to ensure freshness.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Are they suitable for children?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Absolutely! Our products are designed to be nutritious and delicious for the whole family. They're perfect for children aged 3+ as healthy snacking options.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Are they vegetarian?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes, all ZunoFoods products are 100% vegetarian and plant-based. Many are also vegan-friendly. Check individual product pages for specific certifications.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>How should products be stored?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Store products in a cool, dry place away from direct sunlight. Once opened, transfer to airtight containers for maximum freshness. Check packaging for specific storage instructions.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            
+            <div class="contact-content">
+                <form class="contact-form" id="contactForm">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                    <button type="submit" class="cta-btn cta-primary">Send Message</button>
+                </form>
+                
+                <div class="contact-info">
+                    <div class="info-item">
+                        <h4>📍 Address</h4>
+                        <p>ZunoFoods HQ<br>Bangalore, India</p>
+                    </div>
+                    <div class="info-item">
+                        <h4>📧 Email</h4>
+                        <p>hello@zunofood.com</p>
+                    </div>
+                    <div class="info-item">
+                        <h4>📱 Phone</h4>
+                        <p>+91 9876 543 210</p>
+                    </div>
+                    <div class="info-item">
+                        <h4>🕐 Hours</h4>
+                        <p>Mon-Fri: 10AM - 6PM IST</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h4>About Us</h4>
+                    <ul>
+                        <li><a href="#about">Our Story</a></li>
+                        <li><a href="#mission">Our Mission</a></li>
+                        <li><a href="#values">Our Values</a></li>
+                        <li><a href="#team">Team</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="#products">All Products</a></li>
+                        <li><a href="#bestsellers">Best Sellers</a></li>
+                        <li><a href="#new">New Arrivals</a></li>
+                        <li><a href="#bundles">Bundles & Offers</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#contact">Contact Us</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#shipping">Shipping Info</a></li>
+                        <li><a href="#track">Track Order</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#privacy">Privacy Policy</a></li>
+                        <li><a href="#terms">Terms & Conditions</a></li>
+                        <li><a href="#shipping">Shipping Policy</a></li>
+                        <li><a href="#refund">Refund Policy</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="https://facebook.com/zunofood" target="_blank" rel="noopener noreferrer">Facebook</a>
+                        <a href="https://instagram.com/zunofood" target="_blank" rel="noopener noreferrer">Instagram</a>
+                        <a href="https://twitter.com/zunofood" target="_blank" rel="noopener noreferrer">Twitter</a>
+                        <a href="https://youtube.com/@zunofood" target="_blank" rel="noopener noreferrer">YouTube</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 ZunoFoods. All rights reserved.</p>
+                <div class="payment-methods">
+                    <span>💳 Razorpay</span>
+                    <span>🏦 Bank Transfer</span>
+                    <span>📱 UPI</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky Cart Button (Mobile) -->
+    <button class="sticky-cart" id="stickyCart">
+        View Cart
+        <span class="cart-count-sticky" id="cartCountSticky">0</span>
+    </button>
+
+    <!-- WhatsApp Chat Button -->
+    <a href="https://wa.me/919876543210?text=Hi%20ZunoFoods%2C%20I%20have%20a%20question" 
+       target="_blank" rel="noopener noreferrer" 
+       class="whatsapp-btn" 
+       aria-label="Chat on WhatsApp">
+        💬
+    </a>
+
+    <!-- Exit Intent Popup -->
+    <div class="exit-popup" id="exitPopup">
+        <button class="close-popup" onclick="document.getElementById('exitPopup').style.display='none'">×</button>
+        <h3>Wait! Don't Miss Out 🎉</h3>
+        <p>Get 20% OFF your first order</p>
+        <p class="popup-code">Code: <strong>HEALTHY20</strong></p>
+        <button class="cta-btn cta-primary" onclick="document.getElementById('exitPopup').style.display='none'">
+            Continue Shopping
+        </button>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js" defer></script>
+</body>
+</html>
